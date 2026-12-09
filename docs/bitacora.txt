@@ -5,9 +5,9 @@ Lo que voy haciendo, explicado paso a paso.
 ======================================================================
 AHORA
 ======================================================================
-Terminaron los 8 frentes: 467 problemas documentados (más unos 55
-candidatos sin verificar). Ahora estoy juntando todo, sacando
-duplicados y armando el ranking final.
+Terminó la investigación. Ranking final listo (ver PASO 4) y
+lista de lo que tenés que preparar (ver PASO 5). Informe completo en
+reports/Problemas sin resolver en internet.md.
 
 Límite general de esta ronda: los 8 frentes comparten un cupo de
 búsquedas web y se agotó a mitad de camino. Además, este entorno no
@@ -475,7 +475,104 @@ Top 10 de este frente:
 
 
 ======================================================================
-PASO 4 · RANKING Y FINALISTAS  [en curso]
+PASO 4 · RANKING Y FINALISTAS  [hecho]
 ======================================================================
-Junto todo, saco duplicados, puntúo y elijo los 5 a 10 problemas más
-prometedores, con el primer paso concreto para validar cada uno.
+Junté los 8 frentes, saqué duplicados y puntué cada problema con los 6
+criterios (nota sobre 30), corregida según qué tan firme es la
+evidencia, cuánta competencia hay y si encaja con vos.
+
+LA GRAN CONCLUSIÓN: "seguí la plata que se escapa". El patrón más
+fuerte es LA PLATA QUE NO ENTRA (facturas impagas, cuotas morosas,
+expensas atrasadas, obras sociales que pagan tarde): apareció en 5 de
+los 8 frentes, cada uno por su lado.
+
+RANKING FINAL
+ #  Problema                                              Nota
+ 1. Cobrar lo ya facturado (cobranza amable y automática)  26
+    Para freelancers, oficios, gimnasios, clubes, consorcios.
+ 2. Ganancia real por publicación en Mercado Libre          24
+ 3. Tareas administrativas de estudios contables y
+    gestorías (pedir papeles por WhatsApp, etc.)            24
+ 4. Topes y alertas de gasto en servicios de IA (global,
+    en inglés)                                              24
+ 5. Seguridad de apps hechas con IA, con arreglo guiado     23
+ 6. Actualizar precios desde listas de proveedores          23
+ 7. Expediente migratorio "completo a la primera"
+    (España-Latinoamérica)                                  22
+ 8. Kit del inquilino en España (anuncios falsos y fianza)  21
+ 9. Cobros atrasados de obras sociales (Argentina)          21
+10. Precios con aranceles incluidos para quien vende
+    al exterior                                             20
+
+TRAMPAS (parecen buenas pero conviene evitarlas)
+- Software de facturación Verifactu para autónomos: decenas de
+  programas baratos y una app gratis del propio gobierno.
+- Agendas y recordatorios de turnos genéricos: ya hay muchos y buenos.
+- Apps para consumidores (presupuesto, gastos compartidos): no pagan.
+- Bots para conseguir turnos, mover plata de otros, "humanizar" textos
+  de IA: ilegal, zona gris o requiere licencias.
+
+QUÉ VALIDAR PRIMERO
+1. Cobranza (finalista 1): la señal más repetida, sirve en cualquier
+   país y se puede empezar mañana como servicio hecho a mano.
+2. Uno según tu país: Mercado Libre (finalista 2) si estás en
+   Argentina, Uruguay o México; gestorías (finalista 3) si estás en
+   España.
+3. Opcional: gasto en IA o seguridad de apps (4 o 5) si te manejás en
+   inglés o programás.
+
+Regla para decidir, a las 2 semanas: seguimos con un problema solo si
+al menos 5 de cada 15 personas te cuentan el dolor en plata u horas
+SIN que se lo sugieras, y al menos 3 pagan algo (el servicio a mano,
+una seña o una preventa). Si no, pasamos al siguiente del ranking.
+
+Ojo: el ranking es una lista de hipótesis, no de certezas. Mucha
+evidencia viene de resúmenes del buscador y de blogs de empresas que
+venden la solución. Por eso se valida con gente real antes de
+programar.
+
+
+======================================================================
+PASO 5 · LO QUE TENÉS QUE IR PREPARANDO  [pendiente: te toca a vos]
+======================================================================
+
+A) RESPONDERME ESTO (define qué finalistas probamos)
+   1. ¿En qué país vivís y trabajás?
+   2. ¿En qué trabajaste o qué sabés hacer? (contabilidad, ventas
+      online, programación, salud, oficios, etc.)
+   3. ¿Programás algo? ¿Cómo andás con el inglés?
+   4. ¿Cuánto capital tenés, más o menos?
+   5. ¿Te animás a hablar con desconocidos (WhatsApp, llamadas)?
+
+B) TU LISTA DE CONTACTOS (lo más importante)
+   - Anotá 30 personas o negocios que podrían tener el problema de la
+     cobranza: freelancers, dueños de gimnasios, clubes, talleres,
+     administradores de consorcios, profesionales independientes.
+   - Si estás en Argentina/México: vendedores de Mercado Libre que
+     conozcas. Si estás en España: gestorías o contadores.
+   - Familia y amigos cuentan: sirven para conseguir las primeras
+     charlas y para que te presenten a otros.
+
+C) CUENTAS Y HERRAMIENTAS
+   - Una forma de cobrar: Mercado Pago, transferencia, Bizum o PayPal
+     según tu país. Alcanza con un link de pago.
+   - Poder emitir factura (monotributo en Argentina, autónomo en
+     España, RFC en México). Consultalo con un contador antes de
+     cobrar el primer peso.
+   - WhatsApp Business, idealmente en un número separado del personal.
+   - Un dominio propio (unos 10-15 USD por año) para la página.
+   - Un calendario para agendar charlas (Google Calendar alcanza).
+
+D) TIEMPO EN LAS PRÓXIMAS 2 SEMANAS
+   - Días 1-2: lista de contactos y primeros mensajes.
+   - Días 3-10: 12 a 15 charlas de 20-30 minutos. Preguntás por la
+     última vez que les pasó el problema, cuánto les costó y qué
+     usan hoy. NUNCA preguntes "¿te gustaría esta idea?".
+   - En paralelo: ofrecer el servicio hecho a mano a 3-5 clientes.
+   - Días 11-14: decidir con la regla de arriba.
+
+LO QUE PREPARO YO (decime y arranco)
+   - El guion de las entrevistas y los mensajes para contactar gente.
+   - Una planilla en tu Google Drive para registrar cada charla.
+   - La página con precio y botón de reserva.
+   - Las plantillas de recordatorios de cobro para el servicio manual.
