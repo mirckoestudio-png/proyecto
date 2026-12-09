@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitácora del proyecto</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1f1d1a; --muted: #6b665e; --line: #e6e2da;
+    --card: #ffffff; --accent: #2f6f5e; --accent-soft: #e3f0ec; --warn-soft: #fbf1dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161514; --fg: #ece9e4; --muted: #a39d94; --line: #2e2c29;
+      --card: #1e1d1b; --accent: #7cc4ad; --accent-soft: #1f2f2a; --warn-soft: #2e2818;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .status { background: var(--accent-soft); border-left: 4px solid var(--accent);
+    padding: 14px 16px; border-radius: 8px; margin-bottom: 32px; }
+  .status b { color: var(--accent); }
+  .step { border-left: 2px solid var(--line); padding: 0 0 24px 20px; position: relative; }
+  .step::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px;
+    border-radius: 50%; background: var(--accent); }
+  .step.pending::before { background: var(--line); }
+  .step h2 { font-size: 1.15rem; margin: 0 0 6px; }
+  .tag { display: inline-block; font-size: .75rem; padding: 1px 8px; border-radius: 99px;
+    background: var(--accent-soft); color: var(--accent); margin-left: 6px; vertical-align: middle; }
+  .step.pending .tag { background: var(--line); color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: .92rem;
+    background: var(--card); border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+  .note { background: var(--warn-soft); padding: 12px 14px; border-radius: 8px; margin: 10px 0; }
+  ul { padding-left: 20px; margin: 6px 0; }
+  code { background: var(--line); padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bitácora del proyecto</h1>
+  <p class="sub">Lo que voy haciendo, explicado paso a paso. Actualizada el 9/12/2026.</p>
+
+  <div class="status"><b>Ahora:</b> buscando problemas sin resolver en internet, en 8 frentes a la vez. Cuando termine, los puntúo y armo un ranking.</div>
+
+  <div class="step">
+    <h2>Paso 1 · Ordené la memoria <span class="tag">hecho</span></h2>
+    <p>Tengo un archivo llamado <code>CLAUDE.md</code> en el repositorio. Lo leo al empezar cada sesión nueva, así no tenés que explicarme todo de nuevo.</p>
+    <ul>
+      <li>Saqué de ese archivo todo lo relacionado con la idea de las pymes. Esa idea la recuerdo <b>solo en esta conversación</b>, para retomarla después.</li>
+      <li>Dejé solo lo general: tu objetivo, tus recursos, el idioma y que querés ver mis avances en esta página.</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h2>Paso 2 · Diseñé la búsqueda <span class="tag">hecho</span></h2>
+    <p>Un problema vale la pena cuando hay gente que lo sufre seguido, lo dice en voz alta y ya paga (o pagaría) por resolverlo. Por eso no busco "ideas": busco <b>quejas, pedidos y gastos reales</b>. Lo dividí en 8 frentes que corren en paralelo:</p>
+    <table>
+      <tr><th>Frente</th><th>Qué busco</th></tr>
+      <tr><td>1. Pedidos de herramientas</td><td>Gente diciendo "pagaría por…", "¿existe algo que…?", "ojalá hubiera…" en Reddit, Hacker News, Indie Hackers y foros.</td></tr>
+      <tr><td>2. Quejas del software existente</td><td>Reseñas de 1 y 2 estrellas, subas de precio que enojaron a los usuarios, productos que cerraron y dejaron gente huérfana.</td></tr>
+      <tr><td>3. Trabajo manual que se paga</td><td>Tareas repetitivas que se contratan una y otra vez en Upwork, Fiverr o Workana, y huecos en tiendas de apps y extensiones.</td></tr>
+      <tr><td>4. Cambios de leyes y reglas</td><td>Nuevas obligaciones 2025-2028 (facturación electrónica, accesibilidad, IA, privacidad) que obligan a mucha gente a adaptarse.</td></tr>
+      <tr><td>5. Vida cotidiana</td><td>Trámites, salud, finanzas personales, alquileres, cuidado de mayores, mascotas, viajes, crianza.</td></tr>
+      <tr><td>6. Profesionales y creadores</td><td>Freelancers, creadores de contenido, programadores, docentes, estudiantes, investigadores.</td></tr>
+      <tr><td>7. Pymes y oficios (LatAm y España)</td><td>Un frente más entre los ocho: comercios, salud, gastronomía, construcción, servicios profesionales.</td></tr>
+      <tr><td>8. Problemas nuevos creados por la IA</td><td>Estafas con deepfakes, costos de IA, control de agentes, contenido falso, empresas que no saben cómo adoptarla.</td></tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <h2>Cómo voy a puntuar cada problema</h2>
+    <p>Cada problema recibe una nota del 1 al 5 en seis criterios:</p>
+    <table>
+      <tr><th>Criterio</th><th>Pregunta que responde</th></tr>
+      <tr><td>Dolor</td><td>¿Cuánto le molesta a quien lo sufre?</td></tr>
+      <tr><td>Tamaño</td><td>¿Cuánta gente lo tiene y qué tan seguido?</td></tr>
+      <tr><td>Disposición a pagar</td><td>¿Hay pruebas de que ya gastan plata o tiempo en esto?</td></tr>
+      <tr><td>Hueco en el mercado</td><td>¿Las soluciones que existen son malas, caras o no existen?</td></tr>
+      <tr><td>Facilidad para construir</td><td>¿Lo podemos hacer vos y yo, sin un equipo grande?</td></tr>
+      <tr><td>Acceso a clientes</td><td>¿Sabemos dónde encontrar a la gente que lo sufre?</td></tr>
+    </table>
+    <div class="note"><b>Sobre "miles de problemas":</b> prefiero cientos de problemas con pruebas reales antes que miles sin filtrar. Un problema sin evidencia de que alguien pague nos haría perder meses.</div>
+  </div>
+
+  <div class="step pending">
+    <h2>Paso 3 · Recolectar problemas <span class="tag">en curso</span></h2>
+    <p>Los 8 frentes están buscando ahora mismo. Cuando terminen, acá te cuento qué encontró cada uno.</p>
+  </div>
+
+  <div class="step pending">
+    <h2>Paso 4 · Ranking y finalistas <span class="tag">pendiente</span></h2>
+    <p>Junto todo, saco duplicados, puntúo y elijo los 5 a 10 problemas más prometedores, con el primer paso concreto para validar cada uno.</p>
+  </div>
+</main>
+</body>
+</html>
