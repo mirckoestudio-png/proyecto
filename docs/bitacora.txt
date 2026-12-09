@@ -1,0 +1,145 @@
+BITÁCORA DEL PROYECTO
+Lo que voy haciendo, explicado paso a paso.
+Última actualización: 9/12/2026
+
+======================================================================
+AHORA
+======================================================================
+Buscando problemas sin resolver en internet, en 8 frentes a la vez.
+Terminó 1 de 8 frentes. Cuando terminen todos, los puntúo y armo un
+ranking.
+
+
+======================================================================
+PASO 1 · ORDENÉ LA MEMORIA  [hecho]
+======================================================================
+Tengo un archivo llamado CLAUDE.md en el repositorio. Lo leo al empezar
+cada sesión nueva, así no tenés que explicarme todo de nuevo.
+
+- Saqué de ese archivo todo lo relacionado con la idea de las pymes.
+  Esa idea la recuerdo SOLO en esta conversación, para retomarla después.
+- Dejé solo lo general: tu objetivo, tus recursos, el idioma y que
+  querés ver mis avances en esta bitácora.
+
+
+======================================================================
+PASO 2 · DISEÑÉ LA BÚSQUEDA  [hecho]
+======================================================================
+Un problema vale la pena cuando hay gente que lo sufre seguido, lo dice
+en voz alta y ya paga (o pagaría) por resolverlo. Por eso no busco
+"ideas": busco QUEJAS, PEDIDOS Y GASTOS REALES.
+
+Lo dividí en 8 frentes que corren en paralelo:
+
+1. Pedidos de herramientas
+   Gente diciendo "pagaría por...", "¿existe algo que...?", "ojalá
+   hubiera..." en Reddit, Hacker News, Indie Hackers y foros.
+
+2. Quejas del software existente
+   Reseñas de 1 y 2 estrellas, subas de precio que enojaron a los
+   usuarios, productos que cerraron y dejaron gente huérfana.
+
+3. Trabajo manual que se paga
+   Tareas repetitivas que se contratan una y otra vez en Upwork, Fiverr
+   o Workana, y huecos en tiendas de apps y extensiones.
+
+4. Cambios de leyes y reglas
+   Nuevas obligaciones 2025-2028 (facturación electrónica,
+   accesibilidad, IA, privacidad) que obligan a mucha gente a adaptarse.
+
+5. Vida cotidiana
+   Trámites, salud, finanzas personales, alquileres, cuidado de mayores,
+   mascotas, viajes, crianza.
+
+6. Profesionales y creadores
+   Freelancers, creadores de contenido, programadores, docentes,
+   estudiantes, investigadores.
+
+7. Pymes y oficios (LatAm y España)
+   Un frente más entre los ocho: comercios, salud, gastronomía,
+   construcción, servicios profesionales.
+
+8. Problemas nuevos creados por la IA
+   Estafas con deepfakes, costos de IA, control de agentes, contenido
+   falso, empresas que no saben cómo adoptarla.
+
+
+======================================================================
+CÓMO VOY A PUNTUAR CADA PROBLEMA
+======================================================================
+Cada problema recibe una nota del 1 al 5 en seis criterios:
+
+- Dolor ...................... ¿Cuánto le molesta a quien lo sufre?
+- Tamaño ..................... ¿Cuánta gente lo tiene y qué tan seguido?
+- Disposición a pagar ........ ¿Hay pruebas de que ya gastan plata o
+                               tiempo en esto?
+- Hueco en el mercado ........ ¿Las soluciones que existen son malas,
+                               caras o no existen?
+- Facilidad para construir ... ¿Lo podemos hacer vos y yo, sin un
+                               equipo grande?
+- Acceso a clientes .......... ¿Sabemos dónde encontrar a la gente que
+                               lo sufre?
+
+Sobre "miles de problemas": prefiero cientos de problemas con pruebas
+reales antes que miles sin filtrar. Un problema sin evidencia de que
+alguien pague nos haría perder meses.
+
+
+======================================================================
+PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 1 de 8 frentes listos]
+======================================================================
+
+[LISTO] Frente 1 · Pedidos de herramientas en comunidades
+----------------------------------------------------------------------
+Resultado: 63 problemas documentados.
+
+Límite que encontré: desde este entorno no se pueden leer Reddit ni
+Hacker News directamente. La evidencia viene de resúmenes de búsqueda
+y de sitios que recopilan ideas de Reddit, así que hay que tomarla con
+cuidado. Casi no apareció evidencia en español.
+
+Lo más fuerte que apareció:
+- Plata que se le escapa a los negocios de servicios: facturas que no
+  se cobran (sobre todo oficios: plomeros, electricistas), presupuestos
+  enviados que nadie contesta, clientes que no se presentan al turno.
+- Trabajo administrativo: estudios contables chicos tapados de carga
+  de datos y conciliaciones; equipos chicos que viven en planillas y
+  mails.
+- Precios mencionados: entre 10 y 20 USD por mes por herramientas que
+  automatizan tareas repetitivas sin que tengas que pensar.
+
+Ojo: las ideas que más circulan en esos sitios (un CRM simple,
+recordatorios de suscripciones) las están leyendo miles de
+emprendedores, así que se llenan rápido de competencia.
+
+Top 10 de este frente:
+ 1. Cobro automático de facturas impagas para oficios.
+ 2. Seguimiento de presupuestos sin respuesta.
+ 3. Protección contra ausencias: seña o confirmación por WhatsApp.
+ 4. Recepción de documentos y conciliación para estudios contables.
+ 5. Automatización "hecha por vos" para equipos que viven en planillas.
+ 6. Herramienta que explica por qué Google no indexa las páginas de un
+    sitio.
+ 7. Límites de gasto para que los agentes de IA no se disparen en costo.
+ 8. Reportes automáticos para agencias y negocios con varias sucursales.
+ 9. Limpieza de malware en WordPress (no solo detectarlo).
+10. Protección y seguimiento de propuestas para freelancers.
+
+Idea que surge: muchos de estos problemas ya están validados en inglés
+y podrían llevarse a España y Latinoamérica. Es una inferencia mía,
+todavía sin datos en español que la respalden.
+
+[EN CURSO] Frente 2 · Quejas del software existente
+[EN CURSO] Frente 3 · Trabajo manual que se paga
+[EN CURSO] Frente 4 · Cambios de leyes y reglas
+[EN CURSO] Frente 5 · Vida cotidiana
+[EN CURSO] Frente 6 · Profesionales y creadores
+[EN CURSO] Frente 7 · Pymes y oficios
+[EN CURSO] Frente 8 · Problemas nuevos creados por la IA
+
+
+======================================================================
+PASO 4 · RANKING Y FINALISTAS  [pendiente]
+======================================================================
+Junto todo, saco duplicados, puntúo y elijo los 5 a 10 problemas más
+prometedores, con el primer paso concreto para validar cada uno.
