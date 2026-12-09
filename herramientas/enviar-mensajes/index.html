@@ -58,7 +58,7 @@ footer{margin-top:28px;font-size:13px;color:var(--mute)}
 
 <div class="chips" id="chips" role="group" aria-label="Rubros"></div>
 <div class="opts">
-  <label><input type="checkbox" id="soloTel" checked>Solo los que tienen teléfono</label>
+  <label><input type="checkbox" id="soloTel" checked>Solo los que tienen WhatsApp, teléfono o mail</label>
   <label><input type="checkbox" id="ocultar">Ocultar los ya enviados</label>
 </div>
 <div id="lista"></div>
@@ -84,35 +84,41 @@ const hoy = () => { const d = new Date(); return d.getFullYear()+'-'+(d.getMonth
 const load = (k, v) => { try { return JSON.parse(localStorage.getItem(k)) ?? v; } catch { return v; } };
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 let enviados = load('pm-enviados', {}), cat = load('pm-cat', 'Gimnasio / estudio');
-$('yo').value = load('pm-yo', '');
+$('yo').value = load('pm-yo', '') || 'Mircko';
 $('soloTel').checked = load('pm-solotel', true);
 $('ocultar').checked = load('pm-ocultar', false);
 
 const negocio = n => n.replace(/\s*\(.*?\)\s*/g, ' ').split(/\s+[-–]\s+/)[0].trim();
 const texto = it => (MSG[it.cat] || '').replace('{n}', negocio(it.nombre)).replace('{y}', $('yo').value.trim() || '[tu nombre]');
 
+const visible = d => !$('soloTel').checked || d.tel.length || d.mail;
+// WhatsApp primero; el mail es solo el último recurso
+const rank = d => d.tel.some(p => p.wa) ? 0 : d.tel.length ? 1 : d.mail ? 2 : 3;
+const buscar = it => `<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(negocio(it.nombre) + ' ' + it.ciudad + ' whatsapp')}" target="_blank" rel="noopener">Buscar su WhatsApp</a>`;
 function chips(){
-  const cats = [...new Set(DATA.filter(d => !$('soloTel').checked || d.tel.length).map(d => d.cat))].sort();
+  const cats = [...new Set(DATA.filter(visible).map(d => d.cat))].sort();
   if (!cats.includes(cat)) cat = cats[0];
   $('chips').innerHTML = cats.map(c => {
-    const n = DATA.filter(d => d.cat === c && (!$('soloTel').checked || d.tel.length)).length;
+    const n = DATA.filter(d => d.cat === c && visible(d)).length;
     return `<button class="chip" data-c="${esc(c)}" aria-pressed="${c === cat}">${esc(c)} · ${n}</button>`;
   }).join('');
 }
 function render(){
   chips();
-  const q = DATA.filter(d => d.cat === cat && (!$('soloTel').checked || d.tel.length) && !($('ocultar').checked && enviados[d.id]));
+  const q = DATA.filter(d => d.cat === cat && visible(d) && !($('ocultar').checked && enviados[d.id])).sort((a, b) => rank(a) - rank(b));
   $('hoy').textContent = Object.values(enviados).filter(f => f === hoy()).length;
   $('lista').innerHTML = q.length ? q.map(it => {
     const t = texto(it), sent = enviados[it.id];
     const wa = it.tel.map(p => `<a class="btn main" data-id="${esc(it.id)}" href="https://wa.me/${esc(p.n)}?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">${p.wa ? 'Abrir WhatsApp' : 'Probar en WhatsApp'} · ${esc(p.ver)}</a>`).join('');
     const sinWa = it.tel.length && !it.tel.some(p => p.wa) ? '<p class="warn">Es un teléfono publicado, no sabemos si tiene WhatsApp.</p>' : '';
-    const otros = !it.tel.length ? `<p class="warn">Sin teléfono. ${it.mail ? 'Mail: ' + esc(it.mail) + '. ' : ''}Contacto: ${esc(it.contacto)}</p>` : '';
+    const mail = !it.tel.length && it.mail ? `${buscar(it)}<a class="btn main" data-id="${esc(it.id)}" href="mailto:${esc(it.mail)}?subject=${encodeURIComponent('Consulta breve')}&body=${encodeURIComponent(t)}">Mandar mail</a>` : '';
+    const otros = !it.tel.length ? `<p class="warn">${it.mail ? 'No tiene WhatsApp publicado: primero buscalo; si no aparece, mandá el mail a ' + esc(it.mail) + '.' : 'Sin teléfono ni mail. Buscá su WhatsApp. Contacto: ' + esc(it.contacto)}</p>` : '';
+    const solo = !it.tel.length && !it.mail ? buscar(it) : '';
     return `<article class="card${sent ? ' sent' : ''}">
       <h2>${esc(it.nombre)}</h2>
       <p class="meta">${esc(it.ciudad)}${it.nota ? ' · ' + esc(it.nota) : ''}</p>
       <p class="msg">${esc(t)}</p>
-      <div class="acts">${wa}
+      <div class="acts">${wa}${mail}${solo}
         <button class="btn" data-copy="${esc(it.id)}">Copiar mensaje</button>
         <button class="btn" data-toggle="${esc(it.id)}">${sent ? 'Enviado ✓ · deshacer' : 'Marcar enviado'}</button>
         ${it.fuente ? `<a class="btn" href="${esc(it.fuente)}" target="_blank" rel="noopener">Ver fuente</a>` : ''}
