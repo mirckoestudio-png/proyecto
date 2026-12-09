@@ -6,7 +6,7 @@ Lo que voy haciendo, explicado paso a paso.
 AHORA
 ======================================================================
 Buscando problemas sin resolver en internet, en 8 frentes a la vez.
-Terminaron 5 de 8 frentes. Cuando terminen todos, los puntúo y armo
+Terminaron 7 de 8 frentes. Cuando terminen todos, los puntúo y armo
 un ranking.
 
 Límite general de esta ronda: los 8 frentes comparten un cupo de
@@ -93,7 +93,7 @@ alguien pague nos haría perder meses.
 
 
 ======================================================================
-PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 5 de 8 frentes listos]
+PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 7 de 8 frentes listos]
 ======================================================================
 
 [LISTO] Frente 1 · Pedidos de herramientas en comunidades
@@ -324,9 +324,112 @@ Top 10 de este frente:
  9. Prueba de autoría para estudiantes (documentar su trabajo real).
 10. Auditoría de reseñas y testimonios según la regla de la FTC (EE.UU.).
 
-[EN CURSO] Frente 4 · Cambios de leyes y reglas
+[LISTO] Frente 4 · Cambios de leyes y reglas
+----------------------------------------------------------------------
+Resultado: 66 problemas documentados. Solo unos 13 temas se pudieron
+verificar con fuentes; el resto viene de conocimiento previo (hasta
+mediados de 2026) y quedó marcado para confirmar antes de invertir.
+
+Por qué importa este frente: cuando una ley pone una fecha límite, la
+gente TIENE que resolver el problema, quiera o no. Eso es demanda
+forzada.
+
+Fechas confirmadas:
+- España, Verifactu (software de facturación antifraude): empresas
+  desde el 1/1/2027 (en unas 3 semanas); autónomos y el resto desde
+  el 1/7/2027.
+- España, factura electrónica obligatoria entre empresas: alrededor de
+  octubre 2027 para empresas grandes y octubre 2028 para el resto (las
+  fuentes no coinciden, hay que confirmarlo).
+- Europa, accesibilidad web: obligatoria desde junio 2025. Un juzgado
+  francés ya ordenó a un comercio adaptar su web o pagar 500 EUR por
+  día.
+- Chile: boleta electrónica obligatoria en cada venta desde marzo 2026
+  (el comprobante de la tarjeta no la reemplaza). Unas 600.000
+  terminales de cobro podrían quedar fuera de uso.
+- México: la reforma 2026 endurece mucho las multas por facturas
+  (CFDI).
+- Colombia: los comercios chicos, incluidas las tiendas de barrio,
+  tienen que emitir documento electrónico en cada venta.
+- EE.UU.: terminó la exención de aranceles para envíos chicos; Etsy
+  exige que los vendedores de afuera envíen con impuestos pagos.
+- Android: los desarrolladores tienen que verificar su identidad
+  (desde 2027 en todo el mundo).
+
+Patrón importante: para cada fecha límite ya hay varias herramientas
+chicas publicando guías para captar búsquedas. Los huecos que quedan
+están en segmentos específicos y en el mercado en español, no en la
+obligación en general.
+
+Top 10 de este frente:
+ 1. Puente o kit Verifactu para empresas con software de facturación
+    propio o viejo, y para fabricantes chicos de software de un rubro.
+ 2. Boleta electrónica chilena integrada a cobros por QR o lector de
+    tarjetas, para feriantes y vendedores online.
+ 3. Kit para cumplir la nueva ley de datos personales de Chile
+    (vigente desde 1/12/2026, a confirmar).
+ 4. Paquete de cumplimiento para dueños de alquileres turísticos en
+    España (registros y reportes obligatorios superpuestos).
+ 5. Calculadora de aranceles y precios con impuestos incluidos para
+    artesanos hispanohablantes que venden a EE.UU. y Europa.
+ 6. Bandeja de facturas electrónicas recibidas con seguimiento de
+    pagos para microempresas españolas.
+ 7. Panel para gestorías que les permita seguir y avisar a cada cliente
+    sobre Verifactu y la factura electrónica.
+ 8. Arreglos de accesibilidad en el código real de tiendas PrestaShop y
+    WooCommerce, en español.
+ 9. Módulo de cancelación y renovación automática que cumpla las leyes
+    de EE.UU. para negocios de suscripción.
+10. Mantenimiento por suscripción para apps de pymes que quedan
+    huérfanas ante los requisitos anuales de Google Play y Apple.
+
+[LISTO] Frente 6 · Profesionales y creadores
+----------------------------------------------------------------------
+Resultado: 61 problemas documentados. Reddit bloqueado y cupo de
+búsquedas agotado: faltaron newsletters, estudiantes, coaches y
+consultores.
+
+Lo más fuerte que apareció:
+- Freelancers: el dolor mejor medido es COBRAR TARDE. Al 85% le pagan
+  tarde al menos a veces. En español hay un hueco claro en cobrar en
+  dólares y dejarlo en regla (en Argentina, la factura de exportación
+  ante ARCA; en México, facturas a clientes del exterior). Cobrar
+  desde Latinoamérica se lleva entre 2% y 10% en comisiones.
+- Creadores de contenido: la plata se pierde en la administración de
+  los patrocinios (pagos tardíos, todo en planillas, tarifas mal
+  puestas). Hay unos seis productos para esto en inglés y NINGUNO en
+  español.
+- Programadores: facturas sorpresa de las APIs de IA (un caso pasó de
+  unos cientos a más de 6.000 USD en un mes), sin topes de gasto.
+  Solo pagan por algo que les ahorre plata concreta.
+- Educación: las plataformas de clases particulares se quedan con
+  mucho (Preply entre 18% y 33%, más el 100% de la primera clase).
+- Terapeutas y profesionales independientes: SimplePractice subió su
+  plan básico de 29 a 49 USD por mes.
+- Saturado, a evitar: recortes automáticos de video con IA, edición
+  de podcasts, planificación de clases con IA, registro de horas.
+
+Top 10 de este frente:
+ 1. Cobro de facturas para freelancers hispanohablantes, con previsión
+    de caja y cambios aprobados por el cliente.
+ 2. Control de gasto de APIs de IA para proyectos chicos: topes,
+    alertas y margen por cliente.
+ 3. Cobros en dólares y factura de exportación para freelancers
+    argentinos.
+ 4. Gestor de patrocinios para creadores, en español y varias monedas.
+ 5. Sistema propio para profes particulares que quieren dejar Preply
+    o italki.
+ 6. Verificador de citas académicas (detectar referencias inventadas).
+ 7. Aprobaciones y pedidos de cambio por WhatsApp para freelancers
+    creativos.
+ 8. Archivo de licencias de música con ayuda para disputar reclamos de
+    YouTube.
+ 9. Gestor de consultas simple en español para quienes cobran directo
+    (empezando por coaches y nutricionistas).
+10. Registro de días por país y residencia fiscal para nómadas
+    digitales.
+
 [EN CURSO] Frente 5 · Vida cotidiana
-[EN CURSO] Frente 6 · Profesionales y creadores
 
 
 ======================================================================
