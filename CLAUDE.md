@@ -8,7 +8,7 @@
 - Todavía no eligió idea: estamos explorando problemas de todo tipo para resolver.
 
 ## Cómo quiere trabajar
-- Que le explique lo que voy haciendo en una página que se abre en el panel lateral: `docs/bitacora.html` (actualizarla en cada paso importante y reenviarla con SendUserFile, display "render").
+- Que le explique lo que voy haciendo en una bitácora: `docs/bitacora.txt` (la pidió en .txt) y `docs/bitacora.html` (panel lateral). Mantener las dos actualizadas en cada paso importante y reenviarlas con SendUserFile.
 
 ## Evitar (saturado)
 - Wrappers genéricos de IA, dropshipping, cursos de "hacer plata online", agencias de IA genéricas, bots de trading/cripto, canales faceless.
@@ -19,4 +19,4 @@
 ## Organización del repo
 - `research_notes/<título>/`: notas de investigación.
 - `reports/`: informes finales de investigación.
-- `docs/bitacora.html`: bitácora visible para el usuario.
+- `docs/bitacora.txt` y `docs/bitacora.html`: bitácora visible para el usuario.
