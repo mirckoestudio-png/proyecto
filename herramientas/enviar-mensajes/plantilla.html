@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mensajes a prospectos</title>
+<meta name="claude:search" content="Lista de negocios a contactar, agrupados por rubro, con un botón que abre WhatsApp con el mensaje de presentación ya escrito. Se elige el rubro, se toca el botón y se envía. Marca cuáles ya se enviaron y cuenta los envíos del día. Parecida a una lista de llamadas o un CRM simple.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: herramienta de trabajo, directa, sin adornos.
+   IDEA: la hoja de llamadas de una oficina: una fila por negocio, una acción por fila.
+   PICTURE: la lista misma; el contador del día es lo único grande.
+   COLOUR and TYPE: blanco, negro, planos de hormigón #d8d8d4, amarillo de seguridad solo en el contador. Hanken Grotesk.
+   LAYOUT: una columna de 760px; arriba nombre y filtros, abajo tarjetas. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#eeeeea);--mute:light-dark(#5c5c58,#a8a8a2);--plane:light-dark(#efefec,#262624);--line:light-dark(#d8d8d4,#3a3a37);--accent:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,40px) max(4vw,14px) 64px}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.05;margin:0 0 6px;font-weight:700;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 20px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end;background:var(--plane);padding:16px;border-radius:12px}
+label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+input[type=text]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.count{text-align:right}.count b{display:inline-block;font-size:40px;line-height:1;background:var(--accent);color:#111;padding:4px 10px;border-radius:6px}
+.count span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opts{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-bottom:14px}
+.opts input{width:18px;height:18px;vertical-align:-3px;margin-right:6px}
+.card{border-top:1px solid var(--line);padding:18px 0}
+.card.sent{opacity:.55}
+.card h2{font-size:19px;margin:0;line-height:1.25}
+.meta{font-size:14px;color:var(--mute);margin:2px 0 10px}
+.msg{background:var(--plane);border-radius:8px;padding:12px;font-size:15px;white-space:pre-wrap;margin:0 0 12px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{font:inherit;font-size:15px;font-weight:500;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hint{font-size:13px;color:var(--mute);width:100%}
+.warn{font-size:13px;color:var(--mute);margin-top:8px}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+footer{margin-top:28px;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.top{grid-template-columns:1fr}.count{text-align:left}.btn{flex:1 1 100%;justify-content:center}}
+</style>
+</head>
+<body>
+<main>
+<h1>Mensajes a prospectos</h1>
+<p class="sub">Elegí un rubro, tocá el botón de WhatsApp y enviá. El mensaje ya va escrito con el nombre del negocio y el tuyo.</p>
+
+<div class="top">
+  <div><label for="yo">Tu nombre (va dentro de cada mensaje)</label><input id="yo" type="text" placeholder="Escribí tu nombre" autocomplete="given-name"></div>
+  <div class="count"><b id="hoy">0</b><span>enviados hoy · meta 10</span></div>
+</div>
+
+<div class="chips" id="chips" role="group" aria-label="Rubros"></div>
+<div class="opts">
+  <label><input type="checkbox" id="soloTel" checked>Solo los que tienen teléfono</label>
+  <label><input type="checkbox" id="ocultar">Ocultar los ya enviados</label>
+</div>
+<div id="lista"></div>
+<footer>Los marcados como enviados se guardan solo en este navegador. Los teléfonos salieron de búsquedas públicas y no se verificaron: si WhatsApp dice que el número no existe, pasá al siguiente.</footer>
+</main>
+<script>
+{
+const DATA = /*DATOS*/[];
+const MSG = {
+ 'Gimnasio / estudio':'Hola {n}, ¿cómo están? Soy {y}. Estoy hablando con gimnasios y estudios sobre un tema que se repite mucho: las cuotas que se pagan tarde y el tiempo que lleva reclamarlas. ¿Me darían 15 minutos esta semana para contarme cómo lo manejan ustedes? No vendo nada.',
+ 'Club':'Hola, ¿cómo están? Soy {y}. Estoy hablando con clubes sobre cómo cobran la cuota social y qué hacen con los socios que se atrasan. ¿Alguien de la comisión o de administración me daría 15 minutos esta semana? No vendo nada.',
+ 'Instituto / academia':'Hola {n}, ¿cómo están? Soy {y}. Estoy hablando con institutos sobre el cobro de cuotas mensuales y los alumnos que se atrasan. ¿Me darían 15 minutos esta semana para contarme cómo lo resuelven? No vendo nada.',
+ 'Administración de consorcios':'Hola {n}, ¿cómo están? Soy {y}. Estoy hablando con administraciones sobre la morosidad en expensas y cuánto tiempo se va en reclamarlas. ¿Me darían 15 minutos esta semana para contarme cómo lo manejan? No vendo nada.',
+ 'Estudio contable':'Hola {n}, ¿cómo están? Soy {y} y trabajé en el área contable de un estudio. Estoy hablando con otros estudios sobre dos cosas que nos comían horas: perseguir a los clientes por los papeles y cobrar honorarios atrasados. ¿Me darían 20 minutos esta semana para contarme cómo lo hacen? No vendo nada.',
+ 'Gestoría / asesoría (ES)':'Hola, ¿qué tal? Soy {y} y trabajé en el área contable de un despacho en Argentina. Estoy hablando con gestorías sobre tres cosas: pedir documentación a los clientes, cobrar honorarios atrasados y cómo les están contando lo de Verifactu. ¿Tendríais 20 minutos esta semana para una videollamada? No vendo nada.',
+ 'Vendedor Mercado Libre':'Hola {n}, ¿cómo están? Soy {y}. Estoy hablando con vendedores de Mercado Libre sobre algo que casi nadie tiene claro: cuánto se gana de verdad en cada publicación después de comisiones, envíos e impuestos. ¿Me darían 15 minutos esta semana para contarme cómo lo calculan? No vendo nada.',
+ 'Ferretería / distribuidora':'Hola {n}, ¿cómo están? Soy {y}. Estoy hablando con ferreterías y distribuidoras sobre cómo actualizan los precios cada vez que llega una lista nueva del proveedor. ¿Me darían 15 minutos esta semana para contarme cómo lo hacen? No vendo nada.',
+ 'Centro de salud (obras sociales)':'Hola {n}, ¿cómo están? Soy {y}. Estoy hablando con centros y consultorios sobre la facturación a obras sociales: lo que deben, los atrasos y los rechazos. ¿Alguien de administración me daría 15 minutos esta semana? No vendo nada y no necesito ningún dato de pacientes.'
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hoy = () => { const d = new Date(); return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(); };
+const load = (k, v) => { try { return JSON.parse(localStorage.getItem(k)) ?? v; } catch { return v; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let enviados = load('pm-enviados', {}), cat = load('pm-cat', 'Gimnasio / estudio');
+$('yo').value = load('pm-yo', '');
+$('soloTel').checked = load('pm-solotel', true);
+$('ocultar').checked = load('pm-ocultar', false);
+
+const negocio = n => n.replace(/\s*\(.*?\)\s*/g, ' ').split(/\s+[-–]\s+/)[0].trim();
+const texto = it => (MSG[it.cat] || '').replace('{n}', negocio(it.nombre)).replace('{y}', $('yo').value.trim() || '[tu nombre]');
+
+function chips(){
+  const cats = [...new Set(DATA.filter(d => !$('soloTel').checked || d.tel.length).map(d => d.cat))].sort();
+  if (!cats.includes(cat)) cat = cats[0];
+  $('chips').innerHTML = cats.map(c => {
+    const n = DATA.filter(d => d.cat === c && (!$('soloTel').checked || d.tel.length)).length;
+    return `<button class="chip" data-c="${esc(c)}" aria-pressed="${c === cat}">${esc(c)} · ${n}</button>`;
+  }).join('');
+}
+function render(){
+  chips();
+  const q = DATA.filter(d => d.cat === cat && (!$('soloTel').checked || d.tel.length) && !($('ocultar').checked && enviados[d.id]));
+  $('hoy').textContent = Object.values(enviados).filter(f => f === hoy()).length;
+  $('lista').innerHTML = q.length ? q.map(it => {
+    const t = texto(it), sent = enviados[it.id];
+    const wa = it.tel.map(p => `<a class="btn main" data-id="${esc(it.id)}" href="https://wa.me/${esc(p.n)}?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">${p.wa ? 'Abrir WhatsApp' : 'Probar en WhatsApp'} · ${esc(p.ver)}</a>`).join('');
+    const sinWa = it.tel.length && !it.tel.some(p => p.wa) ? '<p class="warn">Es un teléfono publicado, no sabemos si tiene WhatsApp.</p>' : '';
+    const otros = !it.tel.length ? `<p class="warn">Sin teléfono. ${it.mail ? 'Mail: ' + esc(it.mail) + '. ' : ''}Contacto: ${esc(it.contacto)}</p>` : '';
+    return `<article class="card${sent ? ' sent' : ''}">
+      <h2>${esc(it.nombre)}</h2>
+      <p class="meta">${esc(it.ciudad)}${it.nota ? ' · ' + esc(it.nota) : ''}</p>
+      <p class="msg">${esc(t)}</p>
+      <div class="acts">${wa}
+        <button class="btn" data-copy="${esc(it.id)}">Copiar mensaje</button>
+        <button class="btn" data-toggle="${esc(it.id)}">${sent ? 'Enviado ✓ · deshacer' : 'Marcar enviado'}</button>
+        ${it.fuente ? `<a class="btn" href="${esc(it.fuente)}" target="_blank" rel="noopener">Ver fuente</a>` : ''}
+      </div>${sinWa}${otros}
+    </article>`;
+  }).join('') : '<p class="empty">No hay prospectos para mostrar con estos filtros.</p>';
+}
+function marcar(id, on){ if (on) enviados[id] = hoy(); else delete enviados[id]; save('pm-enviados', enviados); render(); }
+
+$('chips').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; save('pm-cat', cat); render(); });
+$('lista').addEventListener('click', async e => {
+  const a = e.target.closest('a[data-id]');
+  if (a) { setTimeout(() => marcar(a.dataset.id, true), 300); return; }
+  const c = e.target.closest('[data-copy]');
+  if (c) { const it = DATA.find(d => d.id === c.dataset.copy); try { await navigator.clipboard.writeText(texto(it)); c.textContent = 'Copiado ✓'; } catch { c.textContent = 'Seleccioná el texto y copialo'; } return; }
+  const t = e.target.closest('[data-toggle]');
+  if (t) marcar(t.dataset.toggle, !enviados[t.dataset.toggle]);
+});
+$('yo').addEventListener('input', () => { save('pm-yo', $('yo').value); render(); });
+$('soloTel').addEventListener('change', () => { save('pm-solotel', $('soloTel').checked); render(); });
+$('ocultar').addEventListener('change', () => { save('pm-ocultar', $('ocultar').checked); render(); });
+render();
+}
+</script>
+</body>
+</html>
