@@ -1,4 +1,27 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "WebSearch",
+      "WebFetch",
+      "Agent",
+      "Skill",
+      "mcp__Google_Drive",
+      "mcp__Google_Docs",
+      "mcp__Google_Sheets",
+      "mcp__Google_Slides",
+      "mcp__playwright",
+      "mcp__Clay",
+      "mcp__Crustdata",
+      "mcp__claude-artifacts",
+      "mcp__Notion"
+    ]
+  },
   "extraKnownMarketplaces": {
     "ponytail": {
       "source": {
