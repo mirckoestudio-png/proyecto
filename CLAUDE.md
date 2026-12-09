@@ -9,6 +9,7 @@
 
 ## Cómo quiere trabajar
 - Que le explique lo que voy haciendo en una bitácora: `docs/bitacora.txt` (la pidió en .txt) y `docs/bitacora.html` (panel lateral). Mantener las dos actualizadas en cada paso importante y reenviarlas con SendUserFile.
+- También hay una copia en Google Docs, "Bitácora del proyecto" (id `1xthJ3TFQ9BgN6XPd87vkkXmTa9RyrKF0uLBCz2PWACI`). Actualizar SIEMPRE ese mismo archivo (conector Google Docs, `update_doc`), no crear otro.
 
 ## Evitar (saturado)
 - Wrappers genéricos de IA, dropshipping, cursos de "hacer plata online", agencias de IA genéricas, bots de trading/cripto, canales faceless.
