@@ -6,7 +6,7 @@ Lo que voy haciendo, explicado paso a paso.
 AHORA
 ======================================================================
 Buscando problemas sin resolver en internet, en 8 frentes a la vez.
-Terminaron 2 de 8 frentes. Cuando terminen todos, los puntúo y armo
+Terminaron 3 de 8 frentes. Cuando terminen todos, los puntúo y armo
 un ranking.
 
 
@@ -86,7 +86,7 @@ alguien pague nos haría perder meses.
 
 
 ======================================================================
-PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 2 de 8 frentes listos]
+PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 3 de 8 frentes listos]
 ======================================================================
 
 [LISTO] Frente 1 · Pedidos de herramientas en comunidades
@@ -182,7 +182,56 @@ Top 10 de este frente:
 Lo que falta verificar antes de elegir: hablar con vendedores de
 Mercado Libre y Tiendanube, y recorrer a mano las tiendas de apps.
 
-[EN CURSO] Frente 2 · Quejas del software existente
+[LISTO] Frente 2 · Quejas del software existente
+----------------------------------------------------------------------
+Resultado: 45 problemas con evidencia, más 22 candidatos que no pude
+confirmar (quedan para una segunda vuelta).
+
+Límite que encontré: se agotó el cupo de búsquedas y no se pudieron
+abrir los sitios que registran cierres de productos.
+
+Lo más fuerte que apareció:
+- La queja número uno no es "le falta una función": es PAGAR POR COSAS
+  QUE NO USÁS O NO CONTROLÁS. Ejemplos: un comercio que pasó de 100 a
+  860 USD por mes en Klaviyo (email marketing) por un cambio en cómo
+  cobran; HoneyBook subió su plan básico 89%; Fresha cobra 20% sobre
+  clientes que el propio salón consiguió.
+- Subas de precio 2025-26: Microsoft 365, Google Workspace, Slack y
+  Adobe metieron IA en sus planes y subieron precios. Varias
+  herramientas pasaron a cobrar por uso (WhatsApp por mensaje, por
+  ejemplo), y las facturas se volvieron impredecibles.
+- Productos que cierran y dejan gente huérfana: Microsoft Publisher
+  termina en octubre 2026 (y no hay forma simple de abrir los archivos
+  .pub viejos); cerraron Skype, Pocket y Glitch; el navegador Arc
+  cierra el 22/12/2026; Lemon Squeezy (plataforma para vender
+  productos digitales) se está absorbiendo en Stripe y pierde
+  funciones como afiliados y tienda.
+- En español el hueco es estructural: Stripe no funciona directo en
+  Chile, Colombia ni Argentina, y las suscripciones de Mercado Pago son
+  muy básicas para cobrar software mensual. En inglés, la mayoría de
+  las quejas ya tienen alternativas decentes.
+
+Top 10 de este frente:
+ 1. App que baja la factura de Klaviyo bloqueando registros falsos y
+    apagando perfiles inactivos.
+ 2. Capa de cobros por suscripción para Latinoamérica encima de
+    Mercado Pago y pasarelas locales (sin tocar la plata del cliente).
+ 3. Conversor y visor de archivos .pub (Publisher), después un editor
+    simple de boletines.
+ 4. Complemento para ex vendedores de Lemon Squeezy: tienda, descargas,
+    licencias y afiliados sobre cualquier medio de pago.
+ 5. Bandeja de WhatsApp Business con control de costos para negocios
+    chicos de habla hispana.
+ 6. Herramienta liviana de gestión de clientes en español para
+    freelancers creativos.
+ 7. Facturación que cumpla Verifactu (España) metida dentro de un
+    rubro específico.
+ 8. Turnos para salones y estudios sin comisión y sin contrato.
+ 9. Servicio para quitar fondos de imágenes compatible con remove.bg
+    (su cierre está por confirmar).
+10. Página web automática de una sola hoja armada desde la ficha de
+    Google del negocio, con botón de WhatsApp.
+
 [EN CURSO] Frente 4 · Cambios de leyes y reglas
 [EN CURSO] Frente 5 · Vida cotidiana
 [EN CURSO] Frente 6 · Profesionales y creadores
