@@ -16,7 +16,7 @@ Licencias originales en `.claude/licenses/` (MIT para ponytail y agent-skills, A
 `.mcp.json` usa el Chromium ya instalado en los contenedores de Claude Code en la nube (`/opt/pw-browsers/chromium`), en modo headless y con `--no-sandbox`. En una computadora propia habría que sacar esas tres opciones.
 
 ## Tablero de ponytail
-- Se instala como complemento desde su repositorio (versión fijada en v5.3.3) vía `.claude/settings.json`.
+- Instalado como complemento permanente del proyecto (`claude plugin install ponytail@ponytail --scope project`), versión fijada en v5.3.3 en `.claude/settings.json`.
 - Después de cada turno guarda una fila (costo, turnos, tiempo, tokens, tests) en `~/.config/ponytail/band/<proyecto>.csv` y muestra el tablero arriba del cuadro de texto.
 - El webhook está vacío: nada sale del contenedor.
 - En la nube, ese CSV vive en el contenedor y se pierde cuando el contenedor se recicla.
