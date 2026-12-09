@@ -6,8 +6,8 @@ Lo que voy haciendo, explicado paso a paso.
 AHORA
 ======================================================================
 Buscando problemas sin resolver en internet, en 8 frentes a la vez.
-Terminó 1 de 8 frentes. Cuando terminen todos, los puntúo y armo un
-ranking.
+Terminaron 2 de 8 frentes. Cuando terminen todos, los puntúo y armo
+un ranking.
 
 
 ======================================================================
@@ -86,7 +86,7 @@ alguien pague nos haría perder meses.
 
 
 ======================================================================
-PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 1 de 8 frentes listos]
+PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 2 de 8 frentes listos]
 ======================================================================
 
 [LISTO] Frente 1 · Pedidos de herramientas en comunidades
@@ -129,8 +129,60 @@ Idea que surge: muchos de estos problemas ya están validados en inglés
 y podrían llevarse a España y Latinoamérica. Es una inferencia mía,
 todavía sin datos en español que la respalden.
 
+[LISTO] Frente 3 · Trabajo manual que se paga
+----------------------------------------------------------------------
+Resultado: 62 problemas documentados.
+
+Límite que encontré: no pude abrir Upwork, Workana, Tiendanube ni los
+foros de Shopify, y se agotó el cupo de búsquedas compartido entre los
+frentes. Muchos problemas se apoyan solo en títulos de avisos de
+trabajo; cada uno quedó marcado como evidencia fuerte, media o débil.
+
+Lo más fuerte que apareció:
+- La lógica de la plata: hacer estas tareas a mano se paga entre 5 y
+  25 USD por hora, pero los clientes pagan entre 250 y 5.000 USD por
+  proyecto para automatizarlas. O sea: hay disposición a pagar por un
+  producto que las elimine.
+- En español, el grupo más grande de trabajo manual pagado está
+  alrededor de MERCADO LIBRE: subir publicaciones, cambiar precios en
+  masa, sincronizar catálogos, conciliar cobros y calcular la ganancia
+  real por producto. La inflación argentina hace que los precios se
+  actualicen mucho más seguido.
+- TIENDANUBE es la tienda de apps con menos competencia para su
+  tamaño: unas 170-180 mil tiendas activas y 700 apps (cerca de 250
+  tiendas por app). En Shopify se agregaron unas 1.600 apps en un
+  solo mes.
+- Ya saturado: facturación electrónica (ARCA) en Tiendanube, listas de
+  contactos para ventas, redes sociales, bandeja de entrada y agenda.
+
+Top 10 de este frente:
+ 1. Conciliación y ganancia real por venta en Mercado Libre (el panel
+    del vendedor muestra costos estimados, no los cobros reales).
+ 2. Actualizar precios en masa desde las listas del proveedor (PDF o
+    Excel) a la tienda online y a Mercado Libre.
+ 3. Crear y completar publicaciones de Mercado Libre (códigos de
+    barra, campos obligatorios) desde la planilla del proveedor.
+ 4. Mantener catálogo, stock y precios sincronizados entre Tiendanube
+    o WooCommerce y varias cuentas de Mercado Libre.
+ 5. Descarga masiva y consolidación de facturas electrónicas de México
+    (CFDI) para contadores.
+ 6. Conciliación bancaria y clasificación de movimientos para
+    contadores y pymes de habla hispana.
+ 7. Pedidos mayoristas que llegan por mail o PDF, cargados solos en el
+    sistema. Acá apareció la mayor disposición a pagar: un trabajo de
+    5.000 USD.
+ 8. Responder preguntas de compradores en Mercado Libre usando los
+    datos de la publicación.
+ 9. App de venta mayorista para Tiendanube que cubra lo que la función
+    propia no hace.
+10. Publicar cada propiedad en varios portales inmobiliarios argentinos
+    a la vez (las inmobiliarias están en conflicto de precios con
+    Zonaprop en 2026).
+
+Lo que falta verificar antes de elegir: hablar con vendedores de
+Mercado Libre y Tiendanube, y recorrer a mano las tiendas de apps.
+
 [EN CURSO] Frente 2 · Quejas del software existente
-[EN CURSO] Frente 3 · Trabajo manual que se paga
 [EN CURSO] Frente 4 · Cambios de leyes y reglas
 [EN CURSO] Frente 5 · Vida cotidiana
 [EN CURSO] Frente 6 · Profesionales y creadores

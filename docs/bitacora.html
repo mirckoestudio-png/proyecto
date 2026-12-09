@@ -39,6 +39,11 @@
   .note { background: var(--warn-soft); padding: 12px 14px; border-radius: 8px; margin: 10px 0; }
   ul { padding-left: 20px; margin: 6px 0; }
   code { background: var(--line); padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+  .front { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 14px 16px; margin: 12px 0; }
+  .front h3 { font-size: 1rem; margin: 0 0 6px; }
+  .limit { font-size: .9rem; color: var(--muted); margin: 0 0 6px; }
+  .muted { color: var(--muted); font-size: .9rem; }
 </style>
 </head>
 <body>
@@ -46,7 +51,7 @@
   <h1>Bitácora del proyecto</h1>
   <p class="sub">Lo que voy haciendo, explicado paso a paso. Actualizada el 9/12/2026.</p>
 
-  <div class="status"><b>Ahora:</b> buscando problemas sin resolver en internet, en 8 frentes a la vez. Cuando termine, los puntúo y armo un ranking.</div>
+  <div class="status"><b>Ahora:</b> buscando problemas sin resolver en internet, en 8 frentes a la vez. Van 2 de 8 listos. Cuando terminen todos, los puntúo y armo un ranking.</div>
 
   <div class="step">
     <h2>Paso 1 · Ordené la memoria <span class="tag">hecho</span></h2>
@@ -89,8 +94,33 @@
   </div>
 
   <div class="step pending">
-    <h2>Paso 3 · Recolectar problemas <span class="tag">en curso</span></h2>
-    <p>Los 8 frentes están buscando ahora mismo. Cuando terminen, acá te cuento qué encontró cada uno.</p>
+    <h2>Paso 3 · Recolectar problemas <span class="tag">2 de 8 listos</span></h2>
+
+    <div class="front">
+      <h3>Frente 1 · Pedidos de herramientas en comunidades <span class="tag">63 problemas</span></h3>
+      <p class="limit"><b>Límite:</b> desde este entorno no se pueden leer Reddit ni Hacker News directamente; la evidencia viene de resúmenes de búsqueda. Casi no apareció evidencia en español.</p>
+      <ul>
+        <li><b>Plata que se escapa en negocios de servicios:</b> facturas sin cobrar (sobre todo oficios), presupuestos que nadie contesta, clientes que faltan al turno.</li>
+        <li><b>Trabajo administrativo:</b> estudios contables chicos tapados de carga de datos; equipos que viven en planillas y mails.</li>
+        <li><b>Precios mencionados:</b> 10 a 20 USD por mes por herramientas que automatizan tareas repetitivas.</li>
+        <li><b>Ojo:</b> las ideas más difundidas (CRM simple, recordatorios de suscripciones) ya las leen miles de emprendedores.</li>
+      </ul>
+      <p><b>Top 10:</b> cobro de facturas impagas para oficios · seguimiento de presupuestos · protección contra ausencias (seña o confirmación por WhatsApp) · documentos y conciliación para estudios contables · automatización para equipos en planillas · por qué Google no indexa un sitio · límites de gasto para agentes de IA · reportes automáticos para agencias · limpieza de malware en WordPress · seguimiento de propuestas para freelancers.</p>
+    </div>
+
+    <div class="front">
+      <h3>Frente 3 · Trabajo manual que se paga <span class="tag">62 problemas</span></h3>
+      <p class="limit"><b>Límite:</b> no se pudieron abrir Upwork, Workana, Tiendanube ni los foros de Shopify, y se agotó el cupo de búsquedas. Cada problema quedó marcado como evidencia fuerte, media o débil.</p>
+      <ul>
+        <li><b>La lógica de la plata:</b> hacer estas tareas a mano se paga 5 a 25 USD por hora, pero los clientes pagan 250 a 5.000 USD por proyecto para automatizarlas.</li>
+        <li><b>Mercado Libre</b> concentra el mayor trabajo manual pagado en español: subir publicaciones, cambiar precios en masa, sincronizar catálogos, conciliar cobros, calcular ganancia real. La inflación lo hace más frecuente.</li>
+        <li><b>Tiendanube</b> es la tienda de apps con menos competencia para su tamaño: unas 175 mil tiendas y 700 apps (cerca de 250 tiendas por app).</li>
+        <li><b>Ya saturado:</b> facturación electrónica en Tiendanube, listas de contactos, redes sociales, agenda.</li>
+      </ul>
+      <p><b>Top 10:</b> ganancia real por venta en Mercado Libre · precios en masa desde listas de proveedores · publicaciones de Mercado Libre desde planillas · sincronizar Tiendanube/WooCommerce con varias cuentas de Mercado Libre · descarga masiva de facturas CFDI (México) · conciliación bancaria para contadores · pedidos mayoristas por mail o PDF cargados solos (hasta 5.000 USD pagados) · respuestas a preguntas en Mercado Libre · app mayorista para Tiendanube · publicar propiedades en varios portales inmobiliarios.</p>
+    </div>
+
+    <p class="muted">En curso: quejas del software existente · cambios de leyes · vida cotidiana · profesionales y creadores · pymes y oficios · problemas nuevos de la IA.</p>
   </div>
 
   <div class="step pending">
