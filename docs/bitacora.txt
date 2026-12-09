@@ -5,9 +5,9 @@ Lo que voy haciendo, explicado paso a paso.
 ======================================================================
 AHORA
 ======================================================================
-Buscando problemas sin resolver en internet, en 8 frentes a la vez.
-Terminaron 7 de 8 frentes. Cuando terminen todos, los puntúo y armo
-un ranking.
+Terminaron los 8 frentes: 467 problemas documentados (más unos 55
+candidatos sin verificar). Ahora estoy juntando todo, sacando
+duplicados y armando el ranking final.
 
 Límite general de esta ronda: los 8 frentes comparten un cupo de
 búsquedas web y se agotó a mitad de camino. Además, este entorno no
@@ -93,7 +93,7 @@ alguien pague nos haría perder meses.
 
 
 ======================================================================
-PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 7 de 8 frentes listos]
+PASO 3 · RECOLECTAR PROBLEMAS  [hecho: 8 de 8 frentes listos]
 ======================================================================
 
 [LISTO] Frente 1 · Pedidos de herramientas en comunidades
@@ -429,11 +429,53 @@ Top 10 de este frente:
 10. Registro de días por país y residencia fiscal para nómadas
     digitales.
 
-[EN CURSO] Frente 5 · Vida cotidiana
+[LISTO] Frente 5 · Vida cotidiana
+----------------------------------------------------------------------
+Resultado: 61 problemas documentados. Quedaron sin investigar:
+mascotas, casamientos y eventos, viajes, mudanzas, salud mental.
+
+Lo más fuerte que apareció:
+- La disposición a pagar más clara de toda la vida cotidiana: TRÁMITES
+  OBLIGATORIOS CON FECHA LÍMITE Y PLATA EN JUEGO, sobre todo
+  migratorios. En España la gente paga entre 50 y 500 EUR a revendedores
+  por un turno de extranjería, y entre 300 y 1.000 EUR por un turno de
+  visa Schengen. Revender turnos es zona gris; lo legal es preparar el
+  expediente "bien a la primera" y hacerle seguimiento.
+- Donde el hispanohablante está desatendido: la burocracia de salud en
+  Latinoamérica (312.500 tutelas de salud en Colombia en 2025,
+  licencias médicas rechazadas en Chile, turnos y reintegros de
+  prepagas y PAMI en Argentina) y los trámites entre España y
+  Latinoamérica (homologación de títulos, regularización de unas
+  500.000 personas, 2,4 millones de pedidos de nacionalidad por la
+  "ley de nietos").
+- Ya bien resuelto o la gente no paga: declaración de la renta en
+  España, apps de consorcio, control de suscripciones, presupuesto
+  familiar, dividir gastos.
+
+Top 10 de este frente:
+ 1. Avisos de alquiler falsos en España: verificador del aviso y del
+    anunciante.
+ 2. Depósitos de alquiler que no se devuelven: inventario con fecha al
+    entrar y reclamo automático. Junto con el 1 podría ser un "kit del
+    inquilino".
+ 3. Expedientes de extranjería y regularización en España "listos a la
+    primera".
+ 4. Homologación de títulos en España, sobre todo médicos y personal
+    de salud.
+ 5. Nacionalidad española por "ley de nietos": seguimiento del trámite
+    y de los pasos posteriores.
+ 6. Licencias médicas rechazadas o demoradas en Chile.
+ 7. Reclamos de salud y tutelas en Colombia (con límites legales a
+    confirmar con un abogado).
+ 8. Auditor con IA de las liquidaciones de expensas en Argentina.
+ 9. Coordinación del cuidado de padres mayores entre hermanos, en
+    español y por WhatsApp.
+10. Devoluciones de impuestos rechazadas en México (unos 3,3 millones
+    de contribuyentes esperando).
 
 
 ======================================================================
-PASO 4 · RANKING Y FINALISTAS  [pendiente]
+PASO 4 · RANKING Y FINALISTAS  [en curso]
 ======================================================================
 Junto todo, saco duplicados, puntúo y elijo los 5 a 10 problemas más
 prometedores, con el primer paso concreto para validar cada uno.
