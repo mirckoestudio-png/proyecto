@@ -6,8 +6,15 @@ Lo que voy haciendo, explicado paso a paso.
 AHORA
 ======================================================================
 Buscando problemas sin resolver en internet, en 8 frentes a la vez.
-Terminaron 3 de 8 frentes. Cuando terminen todos, los puntúo y armo
+Terminaron 5 de 8 frentes. Cuando terminen todos, los puntúo y armo
 un ranking.
+
+Límite general de esta ronda: los 8 frentes comparten un cupo de
+búsquedas web y se agotó a mitad de camino. Además, este entorno no
+deja abrir muchas páginas (Reddit, Upwork, Workana, diarios, etc.).
+Por eso la evidencia viene sobre todo de resúmenes del buscador. Es
+suficiente para elegir candidatos, pero los finalistas los vamos a
+verificar a fondo (y hablando con gente real) antes de construir.
 
 
 ======================================================================
@@ -86,7 +93,7 @@ alguien pague nos haría perder meses.
 
 
 ======================================================================
-PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 3 de 8 frentes listos]
+PASO 3 · RECOLECTAR PROBLEMAS  [en curso: 5 de 8 frentes listos]
 ======================================================================
 
 [LISTO] Frente 1 · Pedidos de herramientas en comunidades
@@ -232,11 +239,94 @@ Top 10 de este frente:
 10. Página web automática de una sola hoja armada desde la ficha de
     Google del negocio, con botón de WhatsApp.
 
+[LISTO] Frente 7 · Pymes y oficios (LatAm y España)
+----------------------------------------------------------------------
+Resultado: 45 problemas con evidencia y 33 candidatos sin verificar.
+La mayor parte de la evidencia es de Argentina.
+
+Lo más fuerte que apareció:
+- Salud en Argentina: los profesionales que facturan a obras sociales
+  cobran con 4 a 5 meses de atraso, los frenan las autorizaciones y
+  los aranceles están congelados. No apareció software pensado para el
+  profesional individual. Es el dolor mejor documentado del frente.
+- Turnos y ausencias: el dolor es real, pero ya está saturado
+  (AgendaPro tiene buenas reseñas y cuesta desde 19 USD por mes).
+- Mercado Libre: comisiones de más del 20%, que en Argentina cambian
+  según la provincia. En México hay quejas públicas por devoluciones
+  fraudulentas y fondos retenidos.
+- Apps de delivery: se quedan entre 25% y 35% sumando descuentos y
+  publicidad.
+- Consorcios: entre 17% y 35% de morosidad en expensas.
+- España: la obligación Verifactu se postergó a 2027, y quizás a 2028
+  (hay que confirmarlo en el boletín oficial).
+- Problemas que se repiten en TODOS los rubros: cobrar cuotas
+  mensuales a gente que se atrasa, WhatsApp usado como sistema sin
+  orden, factura electrónica, actualizar precios por inflación y
+  comisiones de plataformas.
+
+Top 10 de este frente:
+ 1. Actualizar precios con IA desde las listas de proveedores
+    (ferreterías y corralones).
+ 2. Pedido de documentación y respuestas automáticas para estudios
+    contables.
+ 3. Pruebas contra devoluciones fraudulentas en Mercado Libre.
+ 4. Ganancia real de cada publicación en Mercado Libre.
+ 5. Reserva directa con seña para complejos de cabañas.
+ 6. Seguimiento de lo que debe cada obra social y alertas de
+    autorizaciones para profesionales de la salud.
+ 7. Margen real de lo que liquidan las apps de delivery.
+ 8. Cobro de cuotas con padrón y factura automática (gimnasios, clubes,
+    consorcios).
+ 9. Ajuste de alquileres por índice para propietarios particulares.
+10. Presupuesto con fotos y aprobación del cliente por WhatsApp para
+    talleres mecánicos.
+
+[LISTO] Frente 8 · Problemas nuevos creados por la IA
+----------------------------------------------------------------------
+Resultado: 64 problemas documentados (unos 6 con evidencia débil).
+Casi no hay datos de España ni Latinoamérica: si ese mercado va
+atrasado (oportunidad de llegar primero) es todavía una suposición.
+
+Lo más fuerte que apareció:
+- Lo que más rápido crece: fallas de seguridad en agentes de IA,
+  que pasaron de 13 a 256 por trimestre entre 2025 y 2026. El uso de
+  herramientas de IA no aprobadas por la empresa se triplicó en un año.
+- Estafas: el FBI contó 893 millones de USD perdidos por fraudes con
+  IA en 2025; los mayores de 60 años fueron los más golpeados.
+- Apps hechas con IA (Lovable, Bolt y similares): en un relevamiento
+  de unas 31.000 apps publicadas, el 57% de las que usan Supabase
+  dejaban leer su base de datos a cualquiera. Ya hay algunos
+  escáneres chicos, pero nadie domina.
+- Pymes y IA: la mitad dice que no sabe qué herramientas elegir ni
+  cómo cuidar la privacidad; solo 36% tiene una política de uso
+  escrita. En Europa, desde agosto 2026 toda empresa que usa IA tiene
+  que capacitar a su gente.
+- Búsquedas: los sitios chicos perdieron 60% de su tráfico de Google
+  en dos años; cuando Google muestra un resumen con IA, los clics
+  caen casi 60%.
+- Freelancers: Fiverr y Upwork perdieron clientes por la IA, pero
+  quienes trabajan CON IA cobran 34% más por hora.
+
+Top 10 de este frente:
+ 1. Escáner de seguridad para apps hechas con IA que además explique
+    cómo arreglar cada problema, en español e inglés.
+ 2. Herramienta local que vigile la configuración de agentes de IA de
+    los programadores y avise de riesgos.
+ 3. Límites de gasto, alertas y costo por tarea del uso de IA en
+    equipos chicos.
+ 4. Gobierno de IA simple para pymes de habla hispana: política de uso,
+    inventario de herramientas y registro de capacitación.
+ 5. Verificación de identidad liviana para contrataciones remotas.
+ 6. Medir si un negocio local aparece en las respuestas de la IA, en
+    español.
+ 7. Protocolo de aprobación de pagos contra pedidos falsos del "jefe".
+ 8. Protección familiar contra estafas con voz clonada.
+ 9. Prueba de autoría para estudiantes (documentar su trabajo real).
+10. Auditoría de reseñas y testimonios según la regla de la FTC (EE.UU.).
+
 [EN CURSO] Frente 4 · Cambios de leyes y reglas
 [EN CURSO] Frente 5 · Vida cotidiana
 [EN CURSO] Frente 6 · Profesionales y creadores
-[EN CURSO] Frente 7 · Pymes y oficios
-[EN CURSO] Frente 8 · Problemas nuevos creados por la IA
 
 
 ======================================================================
