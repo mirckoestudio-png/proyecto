@@ -21,3 +21,6 @@
 - `research_notes/<título>/`: notas de investigación.
 - `reports/`: informes finales de investigación.
 - `docs/bitacora.txt` y `docs/bitacora.html`: bitácora visible para el usuario.
+
+## Herramientas instaladas en el repo
+- Skills en `.claude/skills/` (ponytail + agent-skills), agentes en `.claude/agents/`, navegador Playwright vía `.mcp.json`. Detalle en `.claude/SKILLS-INSTALADAS.md`.
