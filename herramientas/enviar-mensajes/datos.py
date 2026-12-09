@@ -40,6 +40,17 @@ for f in sorted(glob.glob(os.path.join(BASE, '*.csv'))):
         items.append({'id': slug(r['Nombre']), 'nombre': r['Nombre'], 'cat': r['Tipo'], 'ciudad': r['Ciudad / país'],
                       'contacto': c, 'fuente': r['De dónde salió'], 'nota': r['Notas'], 'tel': phones,
                       'mail': (MAIL.findall(c) or [None])[0]})
+# Suma los teléfonos que se buscaron después para los que no tenían contacto
+extra = os.path.join(os.path.dirname(__file__), 'telefonos_encontrados.csv')
+if os.path.exists(extra):
+    por_id = {i['id']: i for i in items}
+    for r in csv.DictReader(open(extra, encoding='utf-8')):
+        it, t = por_id.get(r['id']), r['telefono'].strip()
+        if not it or not t or it['tel']: continue
+        n = (es if 'España' in it['ciudad'] else ar)(t)
+        if n:
+            it['tel'].append({'n': n, 'ver': t, 'wa': r['es_whatsapp'].strip().lower() == 'si'})
+            if r['fuente'].strip(): it['fuente'] = r['fuente'].strip()
 json.dump(items, open(os.path.join(os.path.dirname(__file__), 'prospectos.json'), 'w'), ensure_ascii=False)
 con = [i for i in items if i['tel']]
 print(len(items), 'prospectos;', len(con), 'con teléfono;', sum(1 for i in con if any(p['wa'] for p in i['tel'])), 'con WhatsApp marcado;', sum(1 for i in items if not i['tel'] and i['mail']), 'solo mail')
